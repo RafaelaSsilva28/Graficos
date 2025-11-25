@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/estilo.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script>
+        window.pageData = <%- JSON.stringify(data || {}) %>;
+    </script>
+    <script src="/js/graficos.js" defer></script>
+    <title >📊TIPOS DE GRAFICOS📊</title>
+</head>
+<body class="bg-gradient-to-b from-pink-500 to-white">
+    <header class="cabecalho">
+        <h1 class="text-white text-3xl font-bold drop-shadow-[0_0_4px_#ff4da6]"><%= titulo %></h1>
+    </header>
+
+    <main class="container">
+        <section class="grid">
+            <div class="card">
+                <h2 class="text-[#8e44ad] text-3xl font-bold drop-shadow-[0_0_4px_#d91b78]">Vendas por mês</h2>
+                <div class="canvas-wrapper">
+                    <canvas id="lineChart"></canvas>
+                </div>
+            </div>
+
+             <div class="card">
+                <h2 class="text-[#8e44ad] text-3xl font-bold drop-shadow-[0_0_4px_#d91b78]">Vendas por produto</h2>
+                <div class="canvas-wrapper">
+                    <canvas id="barChart"></canvas>
+                </div>
+            </div>
+             <div class="card">
+                <h2 class="text-[#8e44ad] text-3xl font-bold drop-shadow-[0_0_4px_#d91b78]">Dispositivos</h2>
+                <div class="canvas-wrapper">
+                    <canvas id="pieChart"></canvas>
+                </div>
+            </div>
+             <div class="card">
+                <h2 class="text-[#8e44ad] text-3xl font-bold drop-shadow-[0_0_4px_#d91b78]">Quantidade de sabores de rosquinha</h2>
+                <div class="canvas-wrapper">
+                    <canvas id="bubbleChart"></canvas>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <small>Graficos de Vendas - Senai 2025 ✨</small>
+    </footer>
+
+</body>
+</html>
